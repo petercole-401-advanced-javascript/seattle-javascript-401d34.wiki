@@ -1,4 +1,4 @@
-# 00 - Readings: Engineering Topics
+# 00 Readings: Engineering Topics
 
 ## Solving Problems
 SOURCE: https://simpleprogrammer.com/solving-problems-breaking-it-down/
