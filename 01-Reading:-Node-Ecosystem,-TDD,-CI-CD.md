@@ -11,7 +11,7 @@ SOURCE: http://codefellows.github.io/code-401-javascript-guide/curriculum/class-
 
 ## Node.js
 
-- allows devs to write javascript on their operating system with an opensource framework
+- allows devs to write javascript on their operating system with an open source framework
 - it performs very fast
 - it uses Node APIS and V8
 
