@@ -1,6 +1,7 @@
+[Home](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki)
+
 # 02 Reading: Classes, Inheritance, Functional Programming
-- [Home](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki)
-- SOURCE: https://codefellows.github.io/code-401-javascript-guide/curriculum/class-02/DISCUSSION.html
+SOURCE: https://codefellows.github.io/code-401-javascript-guide/curriculum/class-02/DISCUSSION.html
 
 ## Functional Programming
 
