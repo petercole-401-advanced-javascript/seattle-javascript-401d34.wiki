@@ -1,6 +1,6 @@
 [Home](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki)
 
-# 04 Reading: Advanced Mongo/Mongoose
+# 04 Reading: Advanced Mongo & Mongoose
 
 ## Testing Mongo ([source](https://dev.to/paulasantamaria/testing-node-js-mongoose-with-an-in-memory-database-32np))
 
