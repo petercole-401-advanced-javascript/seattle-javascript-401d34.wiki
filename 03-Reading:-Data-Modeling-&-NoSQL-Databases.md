@@ -1,4 +1,4 @@
-# 03 Readings: Data Modeling & NoSQL Databases
+# 03 Reading: Data Modeling & NoSQL Databases
 SOURCE: https://codefellows.github.io/code-401-javascript-guide/curriculum/class-03/DISCUSSION.html
 
 ## JS Data Modeling
