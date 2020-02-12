@@ -4,10 +4,18 @@
 
 ## Testing Mongo ([source](https://dev.to/paulasantamaria/testing-node-js-mongoose-with-an-in-memory-database-32np))
 
-- __Repository Pattern__ A Repository mediates between the domain and data mapping layers, acting like an in-memory domain object collection. Client objects construct query specifications declaratively and submit them to Repository for satisfaction. Objects can be added to and removed from the Repository, as they can from a simple collection of objects, and the mapping code encapsulated by the Repository will carry out the appropriate operations behind the scenes.
-![repository pattern example](https://cubettech.com/wp-content/uploads/2015/07/Reposiory-Design-Pattern.png "repository pattern example")
+- mongodb-memory-server, found on [GitHub](https://github.com/nodkz/mongodb-memory-server) and [NPM](https://www.npmjs.com/package/mongodb-memory-server) allows us to start a `mongod` process that stores the data in memory
+  - Offers much faster development
+  - Don't have to create any mocks
+  - Reliable and easy testing
+  - HOWEVER, eats memory and slower actual test runtimes
+  - Boilerplate example ([source](https://github.com/pawap90/test-mongoose-inmemory))
 
 ## Interfaces and Repositories ([source](https://cubettech.com/resources/blog/introduction-to-repository-design-pattern/))
+
+- __Repository Pattern__ A Repository mediates between the domain and data mapping layers, acting like an in-memory domain object collection. Client objects construct query specifications declaratively and submit them to Repository for satisfaction. Objects can be added to and removed from the Repository, as they can from a simple collection of objects, and the mapping code encapsulated by the Repository will carry out the appropriate operations behind the scenes.
+
+![repository pattern example](https://cubettech.com/wp-content/uploads/2015/07/Reposiory-Design-Pattern.png "repository pattern example")
 
 ## Additional Resources
 
