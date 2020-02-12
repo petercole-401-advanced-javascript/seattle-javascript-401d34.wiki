@@ -5,6 +5,9 @@ SOURCE: https://codefellows.github.io/code-401-javascript-guide/curriculum/class
 
 ## Functional Programming
 
-- _Pure Functions_ are single purpose functions, receive one input and export one output
+- __Pure Functions__ are single purpose functions, receive one input and export one output
 - They can never mutate data, produce no side effects and can be easily reused
 
+- __Higher Order Functions__ they operates on other functions and can take in a function as input, or return one as output
+
+- __Immutable State__ is an object whose state cannot be modified after it is created ([source](https://en.wikipedia.org/wiki/Immutable_object))
