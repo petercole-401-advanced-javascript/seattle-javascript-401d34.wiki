@@ -1,7 +1,7 @@
 [Home](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki)
 
 # 01 Reading: Node Ecosystem, TDD, CI/CD
-SOURCE: http://codefellows.github.io/code-401-javascript-guide/curriculum/class-01/DISCUSSION.html
+([source](http://codefellows.github.io/code-401-javascript-guide/curriculum/class-01/DISCUSSION.html))
 
 ## File Structure
 
