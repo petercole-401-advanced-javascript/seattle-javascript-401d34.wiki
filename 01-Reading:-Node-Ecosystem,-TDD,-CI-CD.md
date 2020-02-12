@@ -1,6 +1,7 @@
 # 01 Reading: Node Ecosystem, TDD, CI/CD
 [Home](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki)
 ## File Structure
+SOURCE: http://codefellows.github.io/code-401-javascript-guide/curriculum/class-01/DISCUSSION.html
 
 - clean file structure, with root files, lib and public directories, and modularized code
 - lowercase everything but the README.md and anything else that needs to be absolutely emphasized
