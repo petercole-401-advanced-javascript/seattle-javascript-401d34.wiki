@@ -1,8 +1,9 @@
-# 00 Readings: Engineering Topics
 [Home](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki)
+# 00 Readings: Engineering Topics
+SOURCE: https://simpleprogrammer.com/solving-problems-breaking-it-down/
 
 ## Solving Problems
-SOURCE: https://simpleprogrammer.com/solving-problems-breaking-it-down/
+
 - Watch your time
 
 - From a 30-minute algorithmic problem, 70% should go to planning
