@@ -6,5 +6,5 @@
 
 - [02 Reading: Classes, Inheritance, Functional Programming](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/02-Readings:-Classes,-Inheritance,-Functional-Programming)
 
-- [03 Reading: Data Modeling & NoSQL Databases](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/03-Readings:-Data-Modeling-&-NoSQL-Databases)
+- [03 Reading: Data Modeling & NoSQL Databases](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/03-Reading:-Data-Modeling-&-NoSQL-Databases)
 
