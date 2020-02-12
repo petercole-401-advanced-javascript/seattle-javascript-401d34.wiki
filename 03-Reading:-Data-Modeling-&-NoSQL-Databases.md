@@ -1,7 +1,7 @@
 [Home](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki)
 
 # 03 Reading: Data Modeling & NoSQL Databases
-SOURCE: https://codefellows.github.io/code-401-javascript-guide/curriculum/class-03/DISCUSSION.html
+([source](https://codefellows.github.io/code-401-javascript-guide/curriculum/class-03/DISCUSSION.html))
 
 ## JS Data Modeling
 
