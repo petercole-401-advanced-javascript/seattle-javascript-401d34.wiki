@@ -1,6 +1,7 @@
 [Home](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki)
+
 # 00 Readings: Engineering Topics
-SOURCE: https://simpleprogrammer.com/solving-problems-breaking-it-down/
+([source](https://simpleprogrammer.com/solving-problems-breaking-it-down/))
 
 ## Solving Problems
 
