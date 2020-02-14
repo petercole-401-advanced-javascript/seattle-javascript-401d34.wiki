@@ -6,6 +6,36 @@
 ([source 2.2](https://medium.com/basecs/whats-a-linked-list-anyway-part-2-131d96f71996))
 
 ## What it looks like
+```javascript
+class Node{ // set up your node creation
+  constructor(value, next){
+  this.value = value;
+  this.next = next;
+  }
+}
+
+class LinkedList{  // create list
+  constructor(head){
+  this.head = head;
+  }
+  append(node) {  // and add a node at the end
+    let current = this.head;
+    while (current.next !== null){
+      current = current.next;
+    }
+    current.next = node;
+  }
+}
+
+
+```
+
+```javascript
+const a = new Node(a, newNode(b, null));
+// or
+const b = new Node(b, null);
+const a = new Node(a, b);
+```
 
 ![link-list](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-05/resources/images/LinkedList1.PNG "linked list visual")
 
@@ -17,13 +47,6 @@
 - __Next__ is a property called `Next` in each node, references the next node
 - __Head__ is a reference type of type `Node` to the first node in a linked list
 - __Current__ is a `Current` reference of type `Node` that is currently being looked at, traditionally used when traversing through a full linked list, and we typically reset the current to the head to guarantee we are starting from the beginning of the linked list
-```javascript
-class Node{
-constructor(value, next){
-this.value = value;
-}
-}
-```
 
 ## Traversal
 
