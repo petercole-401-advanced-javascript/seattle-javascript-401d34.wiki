@@ -1,10 +1,31 @@
 [Home](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki)
 
 # 05 Linked Lists
-([source](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-05/resources/singly_linked_list.html))
-([source](https://medium.com/basecs/whats-a-linked-list-anyway-part-1-d8b7e6508b9d))
-([source](https://medium.com/basecs/whats-a-linked-list-anyway-part-2-131d96f71996))
+([source 1](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-05/resources/singly_linked_list.html))
+([source 2.1](https://medium.com/basecs/whats-a-linked-list-anyway-part-1-d8b7e6508b9d))
+([source 2.2](https://medium.com/basecs/whats-a-linked-list-anyway-part-2-131d96f71996))
 
 ## What it looks like
 
 ![link-list](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-05/resources/images/LinkedList1.PNG "linked list visual")
+
+- __Linked List__ is a sequence of nodes, in which each node references the next one
+- __Singly__ is where each node has only one reference, `Singly` linked, and references the `Next` node
+- __Doubly__ is where each node has two references, its a a `Doubly` linked list, pointing `Next` and `Previous`
+- __Nodes__ are the individual items/links that live in a linked list, contains the data for each link
+- __Next__ is a property called `Next` in each node, references the next node
+- __Head__ is a reference type of type `Node` to the first node in a linked list
+- __Current__ is a `Current` reference of type `Node` that is currently being looked at, traditionally used when traversing through a full linked list, and we typically reset the current to the head to guarantee we are starting from the beginning of the linked list
+
+## Traversal
+
+- Can't use `foreach` or `for` loops, need to use `while` loops and `Next` to appropriately extract data and check for `null`, which will throw `NullReferenceException` if found
+- `Current` keeps us up to date on where we are in the list
+
+## Creating
+
+- `Add(new)`, `AddBefore(new, existing)` and `AddAfter(new, existing)`
+
+## Reading
+
+-  `Includes(value)` to check for null, `Print()` with `OUTPUT` (see [source 1](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-05/resources/singly_linked_list.html))
