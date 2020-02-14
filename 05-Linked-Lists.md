@@ -6,6 +6,7 @@
 ([source 2.2](https://medium.com/basecs/whats-a-linked-list-anyway-part-2-131d96f71996))
 
 ## What it looks like
+#### Set Up Classes
 ```javascript
 class Node{ // set up your node creation
   constructor(value, next){
@@ -26,17 +27,21 @@ class LinkedList{  // create list
     current.next = node;
   }
 }
-
-
 ```
-
+#### Fibonacci
 ```javascript
-const a = new Node(a, newNode(b, null));
-// or
-const b = new Node(b, null);
-const a = new Node(a, b);
+class makeFibonacci{
+  let current = 0;
+  let next = 1;
+  let temp;
+  while (true){
+    temp = current;
+    current = next;
+    next += temp;
+    this.append(newNode(next, null));
+  }
+}
 ```
-
 ![link-list](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-05/resources/images/LinkedList1.PNG "linked list visual")
 
 - __Linked List__ is a sequence of nodes, in which each node references the next one
