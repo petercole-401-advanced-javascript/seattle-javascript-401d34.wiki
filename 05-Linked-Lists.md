@@ -32,3 +32,8 @@
 
 ## Illustration from [source 2.1](https://medium.com/basecs/whats-a-linked-list-anyway-part-1-d8b7e6508b9d)
 ![node-vis](https://miro.medium.com/max/3753/1*K0_eV07tJtKQSVGKfP18bw.jpeg "node-visual")
+
+## Illustrations from [source 2.2](https://medium.com/basecs/whats-a-linked-list-anyway-part-2-131d96f71996)
+![big-o](https://miro.medium.com/max/3331/1*FC0XX0-9Vx7yCS0dTS2Zrw.jpeg "big o visual")
+![linked-list-insertions](https://miro.medium.com/max/3692/1*Jy5tjwrMdtpGl2ceq4f94A.jpeg "linked list insertions")
+![arrays-linked-list](https://miro.medium.com/max/3692/1*cUehR5S18XSoVLaPNfNzlA.jpeg "arrays linked list")
