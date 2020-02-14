@@ -50,8 +50,15 @@ class LinkedList{
   constructor(head){
   this.head = head;
   }
-  appendNextFib(head){
-    head.next = new Node(
+  append(node){
+    let current = ;
+    let prev = ;
+    while (current.next !== null){
+      prev = current;
+      current = current.next;
+    }
+    this.append(new Node((current.value + prev.value), null);
+    current.next = node;
   }
 }
 ```
