@@ -31,7 +31,9 @@ class LinkedList{  // create list
 #### Fibonacci
 ```javascript
 class LinkedList {
-... // from above
+  constructor(head){
+  this.head = head;
+  }
   makeFibonacci(){
     let current = 0;
     let next = 1;
