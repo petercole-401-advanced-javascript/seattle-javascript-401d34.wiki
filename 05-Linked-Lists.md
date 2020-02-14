@@ -30,15 +30,18 @@ class LinkedList{  // create list
 ```
 #### Fibonacci
 ```javascript
-class makeFibonacci{
-  let current = 0;
-  let next = 1;
-  let temp;
-  while (true){
-    temp = current;
-    current = next;
-    next += temp;
-    this.append(newNode(next, null));
+class LinkedList {
+... // from above
+  makeFibonacci{
+    let current = 0;
+    let next = 1;
+    let temp;
+    while (true){
+      temp = current;
+      current = next;
+      next += temp;
+      this.append(new Node(next, null));
+    }
   }
 }
 ```
