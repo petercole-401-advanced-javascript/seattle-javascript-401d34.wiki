@@ -32,7 +32,7 @@ class LinkedList{  // create list
 ```javascript
 class LinkedList {
 ... // from above
-  makeFibonacci{
+  makeFibonacci(){
     let current = 0;
     let next = 1;
     let temp;
