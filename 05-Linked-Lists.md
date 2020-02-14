@@ -45,6 +45,16 @@ class LinkedList {
   }
 }
 ```
+```javascript
+class LinkedList{
+  constructor(head){
+  this.head = head;
+  }
+  appendNextFib(head){
+    head.next = new Node(
+  }
+}
+```
 ![link-list](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-05/resources/images/LinkedList1.PNG "linked list visual")
 
 - __Linked List__ is a sequence of nodes, in which each node references the next one
