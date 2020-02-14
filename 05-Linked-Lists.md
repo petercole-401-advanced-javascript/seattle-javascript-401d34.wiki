@@ -51,8 +51,8 @@ class LinkedList{
   this.head = head;
   }
   append(node){
-    let current = ;
-    let prev = ;
+    let current = this.head;
+    let prev = null;
     while (current.next !== null){
       prev = current;
       current = current.next;
