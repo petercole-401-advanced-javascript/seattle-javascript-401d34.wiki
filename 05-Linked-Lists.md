@@ -10,6 +10,7 @@
 ![link-list](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-05/resources/images/LinkedList1.PNG "linked list visual")
 
 - __Linked List__ is a sequence of nodes, in which each node references the next one
+  - Use Case: Tail Recursion, Solving Fibonacci sequence
 - __Singly__ is where each node has only one reference, `Singly` linked, and references the `Next` node
 - __Doubly__ is where each node has two references, its a a `Doubly` linked list, pointing `Next` and `Previous`
 - __Nodes__ are the individual items/links that live in a linked list, contains the data for each link
