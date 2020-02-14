@@ -29,3 +29,6 @@
 ## Reading
 
 -  `Includes(value)` to check for null, `Print()` with `OUTPUT` (see [source 1](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-05/resources/singly_linked_list.html))
+
+## Illustration from [source 2.1](https://medium.com/basecs/whats-a-linked-list-anyway-part-1-d8b7e6508b9d)
+![node-vis](https://miro.medium.com/max/3753/1*K0_eV07tJtKQSVGKfP18bw.jpeg "node-visual")
