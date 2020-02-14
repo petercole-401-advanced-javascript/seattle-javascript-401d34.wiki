@@ -17,6 +17,13 @@
 - __Next__ is a property called `Next` in each node, references the next node
 - __Head__ is a reference type of type `Node` to the first node in a linked list
 - __Current__ is a `Current` reference of type `Node` that is currently being looked at, traditionally used when traversing through a full linked list, and we typically reset the current to the head to guarantee we are starting from the beginning of the linked list
+```javascript
+class Node{
+constructor(value, next){
+this.value = value;
+}
+}
+```
 
 ## Traversal
 
