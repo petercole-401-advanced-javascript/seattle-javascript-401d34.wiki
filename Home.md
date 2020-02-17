@@ -12,4 +12,4 @@
 
 - [05 Reading: Linked Lists](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/05-Linked-Lists)
 
-- [06 Reading: HTTP and REST]()
+- [06 Reading: HTTP and REST](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/06-Reading:-HTTP-and-REST)
