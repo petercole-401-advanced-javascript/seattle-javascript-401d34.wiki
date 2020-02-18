@@ -29,7 +29,11 @@
 - __Cacheable__: the client should be able to cache the response
 
 #### HTTP/1.1 response
-- A HTTP/1.1 response is also formatted in text and transferred using TCP. The first line of the response contains the HTTP VERSION, STATUS CODE, and STATUS MESSAGE. The following lines are the request headers and are formatted exactly the same way as the request headers. The header section of the request is terminated with an empty line. An optional body follows the header section.
+- A HTTP/1.1 response is formatted in text and transferred using TCP, like the request
+- The first line of the response contains the HTTP VERSION, STATUS CODE, and STATUS MESSAGE
+- The following lines are the request headers and are formatted exactly the same way as the request headers
+- The header section of the request is __terminated with an empty line__
+- An optional body follows the header section
 
 ## REST
 - REST, or __REpresentational State Transfer__, is a means by which we can reference, manipulate, and transfer state
@@ -40,7 +44,7 @@
   - api.server.com - Domain or Server
   - /api/v1 - API Endpoint
   - /people - The resource (This identifies a collection: all people)
-  -/people/12345 - A more specific resource: The person with id 12345
+  - /people/12345 - A more specific resource: The person with id 12345
 
 ## Swagger
 - The standard for documenting REST APIs is with a “live” documentation system: Open API (formerly “Swagger”)
