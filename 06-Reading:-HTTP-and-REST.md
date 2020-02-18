@@ -3,7 +3,7 @@
 # 06 Reading: HTTP and REST
 ([source](https://codefellows.github.io/code-401-javascript-guide/curriculum/class-06/DISCUSSION.html))
 
-### HTTP
+## HTTP
 - The Hypertext Transfer Protocol (HTTP) is a stateless application-
    level protocol for distributed, collaborative, hypertext information
    systems. It uses:
@@ -31,7 +31,7 @@
 #### HTTP/1.1 response
 - A HTTP/1.1 response is also formatted in text and transferred using TCP. The first line of the response contains the HTTP VERSION, STATUS CODE, and STATUS MESSAGE. The following lines are the request headers and are formatted exactly the same way as the request headers. The header section of the request is terminated with an empty line. An optional body follows the header section.
 
-### REST
+## REST
 - REST, or __REpresentational State Transfer__, is a means by which we can reference, manipulate, and transfer state
 - Using HTTP as the transfer protocol, uses a common set of __methods__ (called “verbs”) to operate on the __state__ of a resource (“noun”)
 - A __RESTful Endpoint__ is a URI allows you to performing CRUD operations over HTTP
@@ -42,10 +42,7 @@
   - /people - The resource (This identifies a collection: all people)
   -/people/12345 - A more specific resource: The person with id 12345
 
-### Swagger
+## Swagger
 - The standard for documenting REST APIs is with a “live” documentation system: Open API (formerly “Swagger”)
-
-Once generated, Swagger Docs present developers a way not only see how to use an API, but to actually use it. Yes, this is documentation that allows for live requests from with it.
-
-
-
+- Once generated, Swagger Docs present developers a way not only see how to use an API, but to actually use it
+- This is documentation that allows for live requests from within it
