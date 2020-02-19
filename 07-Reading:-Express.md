@@ -42,8 +42,7 @@
 - Then, use supertest to run tests. This isolates issues and saves you from spinning up your server
 
 - This one is straight from the Reading b/c I don't want to blow it
-> 
-You can wrap superagent in a module (the demo code created an agent.js module that does this)
+> You can wrap superagent in a module (the demo code created an agent.js module that does this)
 Doing this, allows you set up a “mock” of this new agent module
 Create a folder called __mocks__ where the agent.js file is with an agent.js file in it
 When you invoke jest.mock() on the agent file in your test, jest is smart enough to use 
