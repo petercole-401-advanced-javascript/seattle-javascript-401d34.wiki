@@ -46,8 +46,11 @@
 You can wrap superagent in a module (the demo code created an agent.js module that does this)
 Doing this, allows you set up a “mock” of this new agent module
 Create a folder called __mocks__ where the agent.js file is with an agent.js file in it
-When you invoke jest.mock() on the agent file in your test, jest is smart enough to use that mocks version instead of the real one
-Why is this cool? We can 100% fake every call to the API. Again – you don’t want your tests of the web server to be dependent on the API running, so mock (fake) it, so that you are testing only the interface to the API, not the actual data
+When you invoke jest.mock() on the agent file in your test, jest is smart enough to use 
+the mocked version instead of the real one. From this, we can 100% fake every call to the API.
+Again – you don’t want your tests of the web server to be dependent on the API running, 
+so mock (fake) it, so that you are testing only the interface to the API, 
+not the actual data. 
 You test the data/veracity of the API when you write your API tests, not web server tests…
 ```
 
