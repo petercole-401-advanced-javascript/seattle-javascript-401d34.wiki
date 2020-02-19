@@ -31,10 +31,10 @@
 - DOES IT MAKE SENSE
 
 ## CRUD Operations with REST and Express
-- CREATE app.post('/resource')
-- READ app.get('/resource')
-- UPDATE app.put('/resource/:id')
-- DESTROY app.get('/resource/:id')
+- CREATE `app.post('/resource')`
+- READ `app.get('/resource')`
+- UPDATE `app.put('/resource/:id')`
+- DESTROY `app.get('/resource/:id')`
 
 ## Server Testing
 - Don't run in it
