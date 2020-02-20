@@ -18,4 +18,5 @@
 
 - [08 Reading: Express Routing & Connected API](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/08-Reading:-Express-Routing-&-Connected-API)
 
-- [08 Reading: Express Routing & Connected API]()
+- [09 Reading: API Server](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/09-Reading:-API-Server)
+
