@@ -20,3 +20,9 @@
 
 - [09 Reading: API Server](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/09-Reading:-API-Server)
 
+- [11 Reading: Authentication]()
+
+- [12 Reading: OAuth]()
+
+- [14 Reading: Access Control (ACL)]()
+
