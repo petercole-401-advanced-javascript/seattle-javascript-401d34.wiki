@@ -24,5 +24,7 @@
 
 - [12 Reading: OAuth](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/12-Reading:-OAuth)
 
+- [13 Reading: Bearer Authorization](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/13-Reading:-Bearer-Authorization)
+
 - [14 Reading: Access Control (ACL)](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/14-Reading:-Access-Control-(ACL))
 
