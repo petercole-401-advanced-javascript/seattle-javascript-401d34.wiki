@@ -2,3 +2,5 @@
 
 # 13 Reading: Bearer Authorization
 
+[source](https://codefellows.github.io/code-401-javascript-guide/curriculum/class-13/DISCUSSION.html)
+
