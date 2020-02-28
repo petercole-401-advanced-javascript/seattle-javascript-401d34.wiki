@@ -4,7 +4,7 @@
 
 ## Stacks
 
-
+- 
 ## Queues
 
 ## Trees
