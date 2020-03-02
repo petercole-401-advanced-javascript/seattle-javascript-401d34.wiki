@@ -30,5 +30,5 @@
 
 - [15 Reading: Stacks Queues & Trees](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/15-Reading:-Stacks-Queues-&-Trees)
 
-- [16 Reading: Event Driven Applications]()
+- [16 Reading: Event Driven Applications](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/16-Reading:-Event-Driven-Applications)
 
