@@ -28,7 +28,7 @@ const myEventEmitter = new EventEmitter;
 ``javascript
 const EventEmitter = require('events').EventEmitter;
 const chatRoomEvents = new EventEmitter;
-
+```
 function userJoined(username){
   // Assuming we already have a function to alert all users.
   alertAllUsers('User ' + username + ' has joined the chat.');
