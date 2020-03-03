@@ -4,9 +4,15 @@
 
 ## Event Driven Programming
 
+- Everything in JS is an object, everything is a string
+- Most actions in Javascript are event driven
+- UI Events, Express Routes, CRUD, Model Lifecycle Hooks, React frontend
 
 ## Emitting Events
 
+- Examples of emitting events
+  - fs filesystem buffers
+  - database create, read, updates, deletes
 
 ## Extra
 [alligator.io](https://alligator.io/nodejs/event-driven-programming/)
