@@ -13,6 +13,15 @@
 - Examples of emitting events
   - fs filesystem buffers
   - database create, read, updates, deletes
+- Event-Driven Programming makes use of the following concepts
+  - An Event Handler is a callback function that will be called when an event is triggered
+  - A Main Loop listens for event triggers and calls the associated event handler for that event
+
+- We access the EventEmitter class through the events module. Once imported we’ll need to create a new object from the class to start using it.
+```javascript
+const EventEmitter = require('events').EventEmitter;
+const myEventEmitter = new EventEmitter;
+```
 
 ## Extra
 - [alligator.io](https://alligator.io/nodejs/event-driven-programming/)
