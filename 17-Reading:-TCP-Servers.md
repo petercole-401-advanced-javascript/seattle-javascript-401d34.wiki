@@ -13,7 +13,7 @@
 - 1980s, Open Systems Interconnection Reference Model was born as a seven layer model
 
 | # | Layer | Protocol Data Unit | Function | Examples |
-| ------------- |:-------------:|:-----:|:------------- | :------------- |
+|---|:---:|:---:|:---|:---|
 | 7 | Application | Data | Height Level APIs | HTTP, IMAP, POP, SSH |
 | 6 | Presentation | Data | Data translating, including encryption, character encoding, and compression | Strings encoded with null terminated strings vs Strings defined by an Integer Length |
 | 5 | Session | Data | Manages a session though passing data back and fourth | NetBios and Remote Procedure Protocol (RPC) |
