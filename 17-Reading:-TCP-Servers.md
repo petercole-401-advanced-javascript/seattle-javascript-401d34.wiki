@@ -32,7 +32,8 @@
 
 ## TCP ([official](https://www.ietf.org/rfc/rfc793.txt))
 - TCP HEADER
-`Byte 0: Source port
+```
+Byte 0: Source port
 Byte 3: Destination port
 Byte 4: Sequence number
 Byte 8: Acknowledgement number
@@ -41,7 +42,8 @@ Byte 13: CWR, ECE, URG, ACK, PSH, RST, SYN, and FYN flags
 Byte 14: Window size
 Byte 16: Checksum
 Byte 18: Urgent pointer
-Byte 20: Options`
+Byte 20: Options
+```
 
 - Connection Establishment
   - client sends a SYN packet with an random initial sequence number
