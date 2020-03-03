@@ -12,7 +12,7 @@
 - 1980s, Open Systems Interconnection Reference Model was born as a seven layer model
 
 | # | Layer | Protocol Data Unit | Function | Examples |
-| ------------- |:-------------:|:-----:|:------------- | -------------:|
+| ------------- |:-------------:|:-----:|:------------- | :------------- |
 | 7 | Application | Data | Height Level APIs | HTTP, IMAP, POP, SSH |
 | 6 | Presentation | Data | Data translating, including encryption, character encoding, and compression | Strings encoded with null terminated strings vs Strings defined by an Integer Length |
 | 5 | Session | Data | Manages a session though passing data back and fourth | NetBios and Remote Procedure Protocol (RPC) |
@@ -22,12 +22,34 @@
 | 1 | Physical | bit | Transmission and reception of raw data streams over a physical medium | USB, Bluetooth, Ethernet physical layer, SMB, Telephone network modem |
 
 ## Internet Protocol Suite
-- 
+| Layer | Function | Examples |
+| --- | :--- | :---|
+| Application | Provides high level data exchange for use in user application development | HTTP, SMTP, FTP, DHCP |
+| Transport | Provides process to process data exchange | TCP, UDP, µTP |
+| Internet | Maintains computer addressing and identification and manages packet routing | IPv4, IPv6, ICMP |
+| Link Layer | Used to move packets between two different hosts | MAC, ARP, DSL, Ethernet |
 
 ## TCP ([official](https://www.ietf.org/rfc/rfc793.txt))
 - TCP HEADER
+`Byte 0: Source port
+Byte 3: Destination port
+Byte 4: Sequence number
+Byte 8: Acknowledgement number
+Byte 12: Data Offset, NS flag, and 3 undefined bits
+Byte 13: CWR, ECE, URG, ACK, PSH, RST, SYN, and FYN flags
+Byte 14: Window size
+Byte 16: Checksum
+Byte 18: Urgent pointer
+Byte 20: Options`
+
 - Connection Establishment
+  - client sends a SYN packet with an random initial sequence number
+  - server sends a SYN-ACK packet with the acknowledgment number set to one more than the initial sequence number
+  - client responds with an ACK and an acknowledgment number incremented by one
 - Connection Termination
+  - one end sends a FIN Segment
+  - the other sends an ACK segment followed by a FIN segment
+  - the first end will then respond with an ACK segment
 
 ## Resources
 - [youtube for OSI](https://www.youtube.com/watch?v=vv4y_uOneC0)
