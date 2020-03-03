@@ -15,5 +15,5 @@
   - database create, read, updates, deletes
 
 ## Extra
-[alligator.io](https://alligator.io/nodejs/event-driven-programming/)
-[node docs](https://nodejs.org/api/events.html)
+- [alligator.io](https://alligator.io/nodejs/event-driven-programming/)
+- [node docs](https://nodejs.org/api/events.html)
