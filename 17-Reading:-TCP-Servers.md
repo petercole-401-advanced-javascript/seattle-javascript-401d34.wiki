@@ -31,7 +31,7 @@
 | Link Layer | Used to move packets between two different hosts | MAC, ARP, DSL, Ethernet |
 
 ## TCP ([official](https://www.ietf.org/rfc/rfc793.txt))
-- TCP HEADER
+- TCP Header
 ```
 Byte 0: Source port
 Byte 3: Destination port
