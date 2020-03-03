@@ -32,3 +32,5 @@
 
 - [16 Reading: Event Driven Applications](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/16-Reading:-Event-Driven-Applications)
 
+- [17 Reading: TCP Servers](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/17-Reading:-TCP-Servers)
+
