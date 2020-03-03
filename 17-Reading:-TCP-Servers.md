@@ -1,6 +1,7 @@
 [Home](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki)
 
 # 17 Reading: TCP Servers
+[source](https://codefellows.github.io/code-401-javascript-guide/curriculum/class-17/DISCUSSION.html)
 
 ## Event Queues
 - EventEmitters that are called end up in the queue and they work great for asynchronous events
