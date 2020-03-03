@@ -25,7 +25,7 @@ const EventEmitter = require('events').EventEmitter;
 const myEventEmitter = new EventEmitter;
 ```
 - Now we can get started with Event-Driven Programming in Node. Imagine we’re creating a chat room. We want to alert everyone when a new user joins the chat room. We’ll need an event listener for a userJoined event. First, we’ll write a function that will act as our event listener, then we can use EventEmitters on method to set the listener.
-``javascript
+```javascript
 const EventEmitter = require('events').EventEmitter;
 const chatRoomEvents = new EventEmitter;
 ```
