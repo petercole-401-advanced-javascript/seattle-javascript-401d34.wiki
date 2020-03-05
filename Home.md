@@ -34,4 +34,4 @@
 
 - [17 Reading: TCP Servers](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/17-Reading:-TCP-Servers)
 
-- [18 Reading: Socket.io]()
+- [18 Reading: Socket.io](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/18-Reading:-Socket.io)
