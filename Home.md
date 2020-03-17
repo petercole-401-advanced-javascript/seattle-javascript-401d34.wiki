@@ -38,4 +38,6 @@
 
 - [19 Reading: Message Queues](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/19-Reading:-Message-Queues)
 
+- [26 Reading: Component Based UI](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/26-Reading:-Component-Based-UI)
+
 
