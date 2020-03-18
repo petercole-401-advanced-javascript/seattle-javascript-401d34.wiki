@@ -13,17 +13,17 @@
 2. Create a Personal Access Token in your GitHub account
 3. Add this token as a “Secret” called PERSONAL_TOKEN in the repository housing your react app
 4. Add the react workflow .yml file to your repository (in .github/workflows)
-- This will initiate a GitHub Action whenever you push (or merge) code into your repository. This action will run the build command for you, create a new branch called gh-pages and deploy your React static files to that branch, which you can then view at the Github Pages link provided to you
+    - This will initiate a GitHub Action whenever you push (or merge) code into your repository. This action will run the build command for you, create a new branch called gh-pages and deploy your React static files to that branch, which you can then view at the Github Pages link provided to you
 
 ## Deploying to AWS (s3)
 1. Create a new Bucket
-  - Storage containers for static assets
-  - Essentially, these are “folders”
+    - Storage containers for static assets
+    - Essentially, these are “folders”
 2. Objects
-  - These are the things in the buckets (your files)
-  - Upload the contents of your React application build folder to your bucket
+    - These are the things in the buckets (your files)
+    - Upload the contents of your React application build folder to your bucket
 3. Set up to serve websites
-  - Properties Tab “Static Web Hosting” option
+    - Properties Tab “Static Web Hosting” option
 
 ## Deploying to AWS Amplify
 1. Create a new Amplify Workflow
