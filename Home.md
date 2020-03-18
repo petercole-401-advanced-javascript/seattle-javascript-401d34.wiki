@@ -40,4 +40,7 @@
 
 - [26 Reading: Component Based UI](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/26-Reading:-Component-Based-UI)
 
+- [27 Reading: React Testing and Deployment](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/27-Reading:-React-Testing-and-Deployment)
+
+- [28 Reading: Props and State]()
 
