@@ -44,3 +44,6 @@
 
 - [28 Reading: Props and State](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/28-Reading:-Props-and-State)
 
+- [29 Reading]()
+
+- [30 Reading: Hash Tables](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/30-Reading:-Hash-Tables)
