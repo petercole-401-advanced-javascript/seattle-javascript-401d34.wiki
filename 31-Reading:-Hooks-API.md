@@ -13,7 +13,7 @@
 - Returns a stateVariable and setterFunction for you to use to manage state in a functional component
 
 ### In this example …
-- `clicks is the state variable, which will store the number of clicks
+- `clicks` is the state variable, which will store the number of clicks
 - `setClicks` is a function that is called to change the value of clicks
 ### How does this work?
 - By convention, we use `set` + `statevariable` (camel cased) to name this function
