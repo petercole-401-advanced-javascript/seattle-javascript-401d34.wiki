@@ -47,3 +47,5 @@
 - [29 Reading: Component Composition](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/29-Reading:-Component-Composition)
 
 - [30 Reading: Hash Tables](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/30-Reading:-Hash-Tables)
+
+- [31 Reading: Hooks API](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/31-Reading:-Hooks-API)
