@@ -5,9 +5,11 @@
 ## What and Why?
 
 - starts with the word `use`
-- doesn't require arguments or a return, unlike standard React components
 - copy redundant logic from components that isn't state dependent
+- doesn't require arguments or a return, unlike standard React components
+- import them like standard React components
 - the lifecycle of useEffect
+- will not render
 - they easily handle forms
 - pre-fetch API data
 - can connect to services like TCP and socket.io
