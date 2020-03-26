@@ -1,5 +1,6 @@
+[Home](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki)
 
-# 33 Reading: Context API
+# 33 Reading: Context API ([src](https://codefellows.github.io/code-401-javascript-guide/curriculum/class-33/DISCUSSION.html))
 
 ## Context
 - Context passes a state down the component tree through a Provider/Consumer relationship, like prop drilling
