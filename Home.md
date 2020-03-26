@@ -51,3 +51,5 @@
 - [31 Reading: Hooks API](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/31-Reading:-Hooks-API)
 
 - [32 Reading: Custom Hooks](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/32-Reading:-Custom-Hooks)
+
+- [33 Reading: Context API](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/33-Reading:-Context-API)
