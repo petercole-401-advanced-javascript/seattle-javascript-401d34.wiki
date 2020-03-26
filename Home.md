@@ -53,3 +53,5 @@
 - [32 Reading: Custom Hooks](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/32-Reading:-Custom-Hooks)
 
 - [33 Reading: Context API](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/33-Reading:-Context-API)
+
+- [34 Reading: Login and Auth in React](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/34-Reading:-Login-and-Auth-in-React)
