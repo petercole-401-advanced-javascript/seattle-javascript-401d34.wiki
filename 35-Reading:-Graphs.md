@@ -8,7 +8,19 @@
 ## Directed v Undirected
 ### Undirected Graphs
 - DEF: each edge is undirected or bi-directional and the graph doesn't move in any direction
-- in the graph below, Node C is connected to Node A, Node E and Node B
-  - there are no “directions” given to point to specific vertices
-  - the connection is bi-directional
+- EX: Below, Node C is connected to Node A, Node E and Node B
+  - There are no “directions” given to point to specific vertices
+  - The connection is bi-directional
+  - Vertices/Nodes = `{a,b,c,d,e,f}`
+  - Edges = `{(a,c),(a,d),(b,c),(b,f),(c,e),(d,e),(e,f)}`
+
 ![undirected-graph](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/UndirectedGraph.PNG "undirected graph")
+
+### Directed Graphs, aka Digraph, but I digress
+- DEF: a graph where every edge is directed
+- EX: Each node is directed at another node with a specific requirement of what node should be referenced next
+  - Vertices = {a,b,c,d,e,f}
+  - Edges = {(a,c),(b,c),(b,f),(c,e),(d,a),(d,e)(e,c)(e,f)}
+
+![digraph](https://codefellows.github.io/common_curriculum/data_structures_and_algorithms/Code_401/class-35/resources/assets/DirectedGraph.PNG "digraph")
+
