@@ -57,3 +57,5 @@
 - [34 Reading: Login and Auth in React](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/34-Reading:-Login-and-Auth-in-React)
 
 - [35 Reading: Graphs](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/35-Reading:-Graphs)
+
+- [36 Reading: State with Redux](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/36-Reading:-State-with-Redux)
