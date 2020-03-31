@@ -14,3 +14,17 @@ let reducers = combineReducers({
   item: itemReducer,
 });
 ```
+```javascript
+import * as actions from "../../store/todo.store.js";
+import * as itemActions from "../../store/item.store.js";
+
+const mapStateToProps = state => ({
+  todo: state.todo,
+  item: state.item,
+});
+
+const mapDispatchToProps = (dispatch, getState) => ({
+  deleteItem: id => dispatch(actions.deleteItem(id)),
+  hideDetails: id => dispatch(itemActions.hideDetails()),
+});
+```
