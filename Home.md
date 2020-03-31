@@ -59,3 +59,5 @@
 - [35 Reading: Graphs](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/35-Reading:-Graphs)
 
 - [36 Reading: State with Redux](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/36-Reading:-State-with-Redux)
+
+- [37 Reading: Combined Reducers in Redux](https://github.com/petercole-401-advanced-javascript/seattle-javascript-401d34/wiki/37-Reading:-Combined-Reducers-in-Redux)
