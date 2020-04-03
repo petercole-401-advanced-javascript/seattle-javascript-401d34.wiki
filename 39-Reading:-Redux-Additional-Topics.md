@@ -35,3 +35,12 @@ console.log(postsSlice)
 
 // { name: ‘posts’, actions : { createPost, updatePost, deletePost, }, reducer }
 ```
+
+## Additional Resources
+- redux store patterns
+  - [ducks modular redux](https://github.com/erikras/ducks-modular-redux)
+  - [redux toolkit](https://redux-toolkit.js.org/)
+- state managers
+  - [mobx](https://mobx.js.org/getting-started.html)
+  - [hookstate](https://hookstate.js.org/)
+
