@@ -9,7 +9,7 @@
 - modeling the data within the reducers
 - community work being done to create a standard
 
-## Redux Toolkit([link](https://redux-toolkit.js.org/))
+## Redux Toolkit ([link](https://redux-toolkit.js.org/))
 - Introducing this helper, that is definitely a subjectively best case scenario for that happening (see link)
 - It helps to build reducers and the action sets so that they cooperate and are easy to pick up
 - For example,
