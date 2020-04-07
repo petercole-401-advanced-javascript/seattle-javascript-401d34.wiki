@@ -2,9 +2,8 @@
 
 # 41 Reading: React Native ([src](https://codefellows.github.io/code-401-javascript-guide/curriculum/class-41/DISCUSSION.html))
 
+## React Native Ecosystem
 ```
-Reading
-React Native Ecosystem
 What is native development?
 Why is it important to develop a native app vs a responsive react app?
 It’s still just state and components
